@@ -1,3 +1,14 @@
+"""Cat's out-of-office reply, in one line.
+
+The joke treats the cat like a coworker with an auto-reply:
+the clean laundry is the office, sleep is the meeting,
+and anything urgent gets knocked off the counter.
+That order-of-receipt detail is the punchline, because
+cats really do process the countertop one object at a time.
+The program below simply writes the line to entry.txt,
+after checking it fits the competition's character gate.
+"""
+
 import os
 
 ENTRY = "Out of office until further notice: I am asleep on your clean laundry, and all urgent matters will be knocked off the counter in the order received."
